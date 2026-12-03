@@ -51,7 +51,7 @@
         <openapi-generator.version>7.22.0</openapi-generator.version>
 
         <!-- Jib — OCI image builds without Docker daemon -->
-        <jib.version>3.5.1</jib.version>
+        <jib.version>3.5.3</jib.version>
 
         <!-- Default image registry (override on command line for CI / k3d) -->
         <!--   Local k3d:   -Ddocker.registry=localhost:5000             -->
