@@ -42,7 +42,7 @@ jobs:
     name: Observability config check
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Validate trace/log correlation wiring
         run: make obs-correlation-check
@@ -55,7 +55,7 @@ jobs:
       java-services: ${{ steps.java-filter.outputs.changes }}
       frontend: ${{ steps.frontend-filter.outputs.frontend }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       # Java services: also rebuilds if common/ or root pom.xml changed
       - uses: dorny/paths-filter@v4
@@ -117,7 +117,7 @@ jobs:
       packages: write   # required to push to ghcr.io
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Set up Java 25 (Temurin)
         uses: actions/setup-java@v5
@@ -165,7 +165,7 @@ jobs:
       packages: write   # required to push to ghcr.io
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Set up Node.js 24
         uses: actions/setup-node@v6
