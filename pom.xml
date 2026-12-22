@@ -42,7 +42,7 @@
         <otel-logback-appender.version>2.21.0-alpha</otel-logback-appender.version>
 
         <!-- JDBC Micrometer observation — wraps DataSource for SQL-level spans (not in Spring Boot BOM) -->
-        <datasource-micrometer.version>2.2.1</datasource-micrometer.version>
+        <datasource-micrometer.version>2.3.1</datasource-micrometer.version>
 
         <!-- Springdoc OpenAPI UI -->
         <springdoc.version>3.0.3</springdoc.version>
