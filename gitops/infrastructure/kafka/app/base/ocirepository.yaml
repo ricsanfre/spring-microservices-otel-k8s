@@ -6,4 +6,4 @@ spec:
   interval: 12h
   url: oci://quay.io/strimzi-helm/strimzi-kafka-operator
   ref:
-    tag: "1.0.0"
+    tag: "1.4.0"
