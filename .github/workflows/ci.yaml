@@ -208,7 +208,7 @@ jobs:
 
       - name: Set up Docker Buildx (container driver for multi-arch)
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
-        uses: docker/setup-buildx-action@v3
+        uses: docker/setup-buildx-action@v4
 
       - name: Set up QEMU for multi-arch emulation
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
