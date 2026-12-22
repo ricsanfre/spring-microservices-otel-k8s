@@ -36,7 +36,7 @@
         <java.version>25</java.version>
 
         <!-- Spring Cloud BOM (release train aligned with Spring Boot 4.x) -->
-        <spring-cloud.version>2025.1.1</spring-cloud.version>
+        <spring-cloud.version>2025.1.6</spring-cloud.version>
 
         <!-- OpenTelemetry Logback appender (alpha — not managed by Spring Boot BOM) -->
         <otel-logback-appender.version>2.21.0-alpha</otel-logback-appender.version>
