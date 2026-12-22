@@ -212,7 +212,7 @@ jobs:
 
       - name: Set up QEMU for multi-arch emulation
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
-        uses: docker/setup-qemu-action@v3
+        uses: docker/setup-qemu-action@v4
 
       - name: Build and push frontend-service image (multi-arch)
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
