@@ -37,7 +37,7 @@ services:
 
   # ── Shared databases ────────────────────────────────────────────────────────
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     profiles: [infra]
     environment:
       POSTGRES_USER: postgres
